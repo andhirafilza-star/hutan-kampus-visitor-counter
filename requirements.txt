@@ -1,0 +1,8 @@
+# torch & torchvision TIDAK ditulis di sini: dipasang otomatis oleh setup_gpu.py
+# (versi GPU/CUDA bila ada GPU NVIDIA, versi CPU bila tidak ada).
+ultralytics>=8.3.0
+opencv-python
+PySide6
+pandas
+openpyxl
+pyqtgraph

@@ -1,0 +1,41 @@
+{
+  "app_name": "Hutan Kampus",
+  "app_subtitle": "Visitor Counter",
+  "model_path": "",
+  "theme": "dark",
+  "source_mode": "file",
+  "file_path": "",
+  "webcam_index": 0,
+  "rtsp_url": "",
+  "start_sec": 0,
+  "duration_sec": 0,
+  "frame_skip": 1,
+  "gate": "Pintu Masuk Hutan",
+  "kepadatan_batas": [
+    40,
+    100
+  ],
+  "line": [
+    0.46510416666666665,
+    0.018518518518518517,
+    0.4671875,
+    0.9777777777777777
+  ],
+  "invert": false,
+  "count_classes": [
+    "person",
+    "pejalan kaki",
+    "pedestrian",
+    "pengunjung",
+    "orang"
+  ],
+  "visitor_label": "Pengunjung",
+  "conf": 0.4,
+  "imgsz": 640,
+  "groups": {
+    "Pengunjung": [
+      "Pengunjung"
+    ]
+  },
+  "non_vehicle_groups": []
+}

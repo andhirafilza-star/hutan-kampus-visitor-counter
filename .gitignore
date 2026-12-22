@@ -1,0 +1,32 @@
+# Lingkungan Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Hasil build (jangan di-commit; installer diunggah lewat GitHub Releases)
+build/
+dist/
+Output/
+*.spec
+build_log.txt
+
+# Hasil pelatihan / evaluasi YOLO
+runs/
+
+# Data lokal (bisa berisi data asli pengunjung)
+data/
+*.db
+*.sqlite
+
+# Video uji (ukuran besar / bisa memuat wajah orang)
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Editor / sistem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
